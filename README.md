@@ -80,8 +80,6 @@ A minimalist e-commerce storefront project with product browsing, user authentic
 
 ![GitHub contribution streak](https://streak-stats.demolab.com/?user=Anshumanpalai&hide_border=true&background=0d1117&stroke=1f2937&ring=a78bfa&fire=60a5fa&currStreakLabel=a78bfa&sideLabels=c9d1d9&dates=8b949e&currStreakNum=e6edf3&sideNums=e6edf3)
 
-![GitHub contribution activity graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Anshumanpalai&bg_color=0d1117&color=c9d1d9&line=60a5fa&point=a78bfa&area=true&area_color=60a5fa&hide_border=true&custom_title=Contribution%20Activity)
-
 *If a stats widget is unavailable, you can always view my activity on [GitHub](https://github.com/Anshumanpalai).*
 
 ---

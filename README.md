@@ -1,12 +1,16 @@
-<img align="right" width="320" alt="Retro pixel-art animation of a developer coding at a neon blue and purple desk setup, drinking steaming chai, with a glowing Code Chai Repeat sign" src="assets/code-chai-repeat.gif" />
+<p align="center">
+  <img width="340" alt="Retro pixel-art animation of a developer coding at a neon blue and purple desk setup, drinking steaming chai, with a glowing Code Chai Repeat sign" src="assets/code-chai-repeat.gif" />
+</p>
 
-# Hi, I'm Anshuman Palai 👋
+<h1 align="center">Hi, I'm Anshuman Palai 👋</h1>
 
-**Java Full Stack Developer | B.Tech CSE '28 | Problem Solver**
+<p align="center"><strong>Java Full Stack Developer | B.Tech CSE '28 | Problem Solver</strong></p>
 
-[![Typing introduction](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=2800&pause=1000&color=A78BFA&vCenter=true&width=440&height=34&lines=Java+Full+Stack+Developer;CSE+%2728+%40+Chandigarh+University;DSA+%26+Problem+Solving+in+Java;Building+Practical+Software)](https://github.com/Anshumanpalai)
-
-<br clear="right" />
+<p align="center">
+  <a href="https://github.com/Anshumanpalai">
+    <img alt="Typing introduction" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=2800&pause=1000&color=A78BFA&center=true&vCenter=true&width=480&height=34&lines=Java+Full+Stack+Developer;CSE+%2728+%40+Chandigarh+University;DSA+%26+Problem+Solving+in+Java;Building+Practical+Software" />
+  </a>
+</p>
 
 ---
 
@@ -76,26 +80,48 @@ A minimalist e-commerce storefront project with product browsing, user authentic
 
 ## GitHub Statistics
 
-![Anshuman's GitHub statistics](https://github-readme-stats.vercel.app/api?username=Anshumanpalai&show_icons=true&hide_rank=true&hide_border=true&bg_color=0d1117&title_color=60a5fa&icon_color=a78bfa&text_color=c9d1d9) ![Most used languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Anshumanpalai&layout=compact&hide_border=true&bg_color=0d1117&title_color=60a5fa&text_color=c9d1d9)
+<p align="center">
+  <img width="345" alt="Anshuman's GitHub statistics" src="https://github-readme-stats.vercel.app/api?username=Anshumanpalai&show_icons=true&hide_rank=true&hide_border=true&bg_color=0d1117&title_color=60a5fa&icon_color=a78bfa&text_color=c9d1d9" />
+  &nbsp;
+  <img width="355" alt="Most used languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Anshumanpalai&layout=compact&hide_border=true&bg_color=0d1117&title_color=60a5fa&text_color=c9d1d9" />
+</p>
 
-![GitHub contribution streak](https://streak-stats.demolab.com/?user=Anshumanpalai&hide_border=true&background=0d1117&stroke=1f2937&ring=a78bfa&fire=60a5fa&currStreakLabel=a78bfa&sideLabels=c9d1d9&dates=8b949e&currStreakNum=e6edf3&sideNums=e6edf3)
+<p align="center">
+  <img width="495" alt="GitHub contribution streak" src="https://streak-stats.demolab.com/?user=Anshumanpalai&hide_border=true&background=0d1117&stroke=1f2937&ring=a78bfa&fire=60a5fa&currStreakLabel=a78bfa&sideLabels=c9d1d9&dates=8b949e&currStreakNum=e6edf3&sideNums=e6edf3" />
+</p>
 
-*If a stats widget is unavailable, you can always view my activity on [GitHub](https://github.com/Anshumanpalai).*
+<p align="center">
+  <em>If a stats widget is unavailable, you can always view my activity on <a href="https://github.com/Anshumanpalai">GitHub</a>.</em>
+</p>
 
 ---
 
 ## LeetCode Statistics
 
-[![Anshuman's LeetCode statistics](https://leetcard.jacoblin.cool/anshuxdev?theme=dark&font=Fira%20Code&border=0&radius=6)](https://leetcode.com/u/anshuxdev/)
+<p align="center">
+  <a href="https://leetcode.com/u/anshuxdev/">
+    <img alt="Anshuman's LeetCode statistics" src="https://leetcard.jacoblin.cool/anshuxdev?theme=dark&font=Fira%20Code&border=0&radius=6" />
+  </a>
+</p>
 
-[View my LeetCode profile](https://leetcode.com/u/anshuxdev/)
+<p align="center">
+  <a href="https://leetcode.com/u/anshuxdev/">View my LeetCode profile</a>
+</p>
 
 ---
 
 ## Connect With Me
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-161b22?style=flat-square&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzYwYTVmYSI%2BPHBhdGggZD0iTTIwLjQ0NyAyMC40NTJoLTMuNTU0di01LjU2OWMwLTEuMzI4LS4wMjctMy4wMzctMS44NTItMy4wMzctMS44NTMgMC0yLjEzNiAxLjQ0NS0yLjEzNiAyLjkzOXY1LjY2N0g5LjM1MVY5aDMuNDE0djEuNTYxaC4wNDZjLjQ3Ny0uOSAxLjYzNy0xLjg1IDMuMzctMS44NSAzLjYwMSAwIDQuMjY3IDIuMzcgNC4yNjcgNS40NTV2Ni4yODZ6TTUuMzM3IDcuNDMzYTIuMDYyIDIuMDYyIDAgMCAxLTIuMDYzLTIuMDY1IDIuMDY0IDIuMDY0IDAgMSAxIDIuMDYzIDIuMDY1em0xLjc4MiAxMy4wMTlIMy41NTVWOWgzLjU2NHYxMS40NTJ6TTIyLjIyNSAwSDEuNzcxQy43OTIgMCAwIC43NzQgMCAxLjcyOXYyMC41NDJDMCAyMy4yMjcuNzkyIDI0IDEuNzcxIDI0aDIwLjQ1MUMyMy4yIDI0IDI0IDIzLjIyNyAyNCAyMi4yNzFWMS43MjlDMjQgLjc3NCAyMy4yIDAgMjIuMjIyIDBoLjAwM3oiLz48L3N2Zz4%3D)](https://www.linkedin.com/in/anshuxdev/) [![GitHub](https://img.shields.io/badge/GitHub-161b22?style=flat-square&logo=github&logoColor=a78bfa)](https://github.com/Anshumanpalai) [![LeetCode](https://img.shields.io/badge/LeetCode-161b22?style=flat-square&logo=leetcode&logoColor=60a5fa)](https://leetcode.com/u/anshuxdev/) [![Portfolio](https://img.shields.io/badge/Portfolio-161b22?style=flat-square&logo=vercel&logoColor=a78bfa)](https://portfolio-3s9b.vercel.app/) [![Email](https://img.shields.io/badge/Email-161b22?style=flat-square&logo=gmail&logoColor=60a5fa)](mailto:mrgameryt9050@gmail.com)
+<p align="center">
+  <a href="https://www.linkedin.com/in/anshuxdev/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-161b22?style=flat-square&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzYwYTVmYSI%2BPHBhdGggZD0iTTIwLjQ0NyAyMC40NTJoLTMuNTU0di01LjU2OWMwLTEuMzI4LS4wMjctMy4wMzctMS44NTItMy4wMzctMS44NTMgMC0yLjEzNiAxLjQ0NS0yLjEzNiAyLjkzOXY1LjY2N0g5LjM1MVY5aDMuNDE0djEuNTYxaC4wNDZjLjQ3Ny0uOSAxLjYzNy0xLjg1IDMuMzctMS44NSAzLjYwMSAwIDQuMjY3IDIuMzcgNC4yNjcgNS40NTV2Ni4yODZ6TTUuMzM3IDcuNDMzYTIuMDYyIDIuMDYyIDAgMCAxLTIuMDYzLTIuMDY1IDIuMDY0IDIuMDY0IDAgMSAxIDIuMDYzIDIuMDY1em0xLjc4MiAxMy4wMTlIMy41NTVWOWgzLjU2NHYxMS40NTJ6TTIyLjIyNSAwSDEuNzcxQy43OTIgMCAwIC43NzQgMCAxLjcyOXYyMC41NDJDMCAyMy4yMjcuNzkyIDI0IDEuNzcxIDI0aDIwLjQ1MUMyMy4yIDI0IDI0IDIzLjIyNyAyNCAyMi4yNzFWMS43MjlDMjQgLjc3NCAyMy4yIDAgMjIuMjIyIDBoLjAwM3oiLz48L3N2Zz4%3D" /></a>
+  <a href="https://github.com/Anshumanpalai"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-161b22?style=flat-square&logo=github&logoColor=a78bfa" /></a>
+  <a href="https://leetcode.com/u/anshuxdev/"><img alt="LeetCode" src="https://img.shields.io/badge/LeetCode-161b22?style=flat-square&logo=leetcode&logoColor=60a5fa" /></a>
+  <a href="https://portfolio-3s9b.vercel.app/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-161b22?style=flat-square&logo=vercel&logoColor=a78bfa" /></a>
+  <a href="mailto:mrgameryt9050@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-161b22?style=flat-square&logo=gmail&logoColor=60a5fa" /></a>
+</p>
 
 ---
 
-*Building, learning and improving one commit at a time.*
+<p align="center">
+  <em>Building, learning and improving one commit at a time.</em>
+</p>

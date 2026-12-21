@@ -1,4 +1,4 @@
-<img align="right" width="180" alt="Animated developer coding illustration" src="https://raw.githubusercontent.com/TheDudeThatCode/TheDudeThatCode/master/Assets/Developer.gif" />
+<img align="right" width="320" alt="Retro pixel-art animation of a developer coding at a neon blue and purple desk setup, drinking steaming chai, with a glowing Code Chai Repeat sign" src="assets/code-chai-repeat.gif" />
 
 # Hi, I'm Anshuman Palai 👋
 
@@ -24,7 +24,7 @@ I'm a B.Tech Computer Science and Engineering student at **Chandigarh University
 
 **Frontend**
 
-![HTML5](https://img.shields.io/badge/HTML5-161b22?style=flat-square&logo=html5&logoColor=60a5fa) ![CSS3](https://img.shields.io/badge/CSS3-161b22?style=flat-square&logo=css3&logoColor=a78bfa) ![JavaScript](https://img.shields.io/badge/JavaScript-161b22?style=flat-square&logo=javascript&logoColor=60a5fa) ![React](https://img.shields.io/badge/React-161b22?style=flat-square&logo=react&logoColor=a78bfa) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-161b22?style=flat-square&logo=tailwindcss&logoColor=60a5fa)
+![HTML5](https://img.shields.io/badge/HTML5-161b22?style=flat-square&logo=html5&logoColor=60a5fa) ![CSS3](https://img.shields.io/badge/CSS3-161b22?style=flat-square&logo=css&logoColor=a78bfa) ![JavaScript](https://img.shields.io/badge/JavaScript-161b22?style=flat-square&logo=javascript&logoColor=60a5fa) ![React](https://img.shields.io/badge/React-161b22?style=flat-square&logo=react&logoColor=a78bfa) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-161b22?style=flat-square&logo=tailwindcss&logoColor=60a5fa)
 
 **Backend**
 
@@ -36,7 +36,7 @@ I'm a B.Tech Computer Science and Engineering student at **Chandigarh University
 
 **Tools**
 
-![Git](https://img.shields.io/badge/Git-161b22?style=flat-square&logo=git&logoColor=60a5fa) ![GitHub](https://img.shields.io/badge/GitHub-161b22?style=flat-square&logo=github&logoColor=a78bfa) ![Docker](https://img.shields.io/badge/Docker-161b22?style=flat-square&logo=docker&logoColor=60a5fa) ![Postman](https://img.shields.io/badge/Postman-161b22?style=flat-square&logo=postman&logoColor=a78bfa) ![Visual Studio Code](https://img.shields.io/badge/VS_Code-161b22?style=flat-square&logo=visualstudiocode&logoColor=60a5fa)
+![Git](https://img.shields.io/badge/Git-161b22?style=flat-square&logo=git&logoColor=60a5fa) ![GitHub](https://img.shields.io/badge/GitHub-161b22?style=flat-square&logo=github&logoColor=a78bfa) ![Docker](https://img.shields.io/badge/Docker-161b22?style=flat-square&logo=docker&logoColor=60a5fa) ![Postman](https://img.shields.io/badge/Postman-161b22?style=flat-square&logo=postman&logoColor=a78bfa) ![Visual Studio Code](https://img.shields.io/badge/VS_Code-161b22?style=flat-square&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzYwYTVmYSI%2BPHBhdGggZD0iTTIzLjE1IDIuNTg3TDE4LjIxLjIxYTEuNDk0IDEuNDk0IDAgMCAwLTEuNzA1LjI5bC05LjQ2IDguNjMtNC4xMi0zLjEyOGEuOTk5Ljk5OSAwIDAgMC0xLjI3Ni4wNTdMLjMyNyA3LjI2MUExIDEgMCAwIDAgLjMyNiA4Ljc0TDMuODk5IDEyIC4zMjYgMTUuMjZhMSAxIDAgMCAwIC4wMDEgMS40NzlMMS42NSAxNy45NGEuOTk5Ljk5OSAwIDAgMCAxLjI3Ni4wNTdsNC4xMi0zLjEyOCA5LjQ2IDguNjNhMS40OTIgMS40OTIgMCAwIDAgMS43MDQuMjlsNC45NDItMi4zNzdBMS41IDEuNSAwIDAgMCAyNCAyMC4wNlYzLjkzOWExLjUgMS41IDAgMCAwLS44NS0xLjM1MnptLTUuMTQ2IDE0Ljg2MUwxMC44MjYgMTJsNy4xNzgtNS40NDh2MTAuODk2eiIvPjwvc3ZnPg%3D%3D)
 
 ---
 
@@ -94,7 +94,7 @@ A minimalist e-commerce storefront project with product browsing, user authentic
 
 ## Connect With Me
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-161b22?style=flat-square&logo=linkedin&logoColor=60a5fa)](https://www.linkedin.com/in/anshuxdev/) [![GitHub](https://img.shields.io/badge/GitHub-161b22?style=flat-square&logo=github&logoColor=a78bfa)](https://github.com/Anshumanpalai) [![LeetCode](https://img.shields.io/badge/LeetCode-161b22?style=flat-square&logo=leetcode&logoColor=60a5fa)](https://leetcode.com/u/anshuxdev/) [![Portfolio](https://img.shields.io/badge/Portfolio-161b22?style=flat-square&logo=vercel&logoColor=a78bfa)](https://portfolio-3s9b.vercel.app/) [![Email](https://img.shields.io/badge/Email-161b22?style=flat-square&logo=gmail&logoColor=60a5fa)](mailto:mrgameryt9050@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-161b22?style=flat-square&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzYwYTVmYSI%2BPHBhdGggZD0iTTIwLjQ0NyAyMC40NTJoLTMuNTU0di01LjU2OWMwLTEuMzI4LS4wMjctMy4wMzctMS44NTItMy4wMzctMS44NTMgMC0yLjEzNiAxLjQ0NS0yLjEzNiAyLjkzOXY1LjY2N0g5LjM1MVY5aDMuNDE0djEuNTYxaC4wNDZjLjQ3Ny0uOSAxLjYzNy0xLjg1IDMuMzctMS44NSAzLjYwMSAwIDQuMjY3IDIuMzcgNC4yNjcgNS40NTV2Ni4yODZ6TTUuMzM3IDcuNDMzYTIuMDYyIDIuMDYyIDAgMCAxLTIuMDYzLTIuMDY1IDIuMDY0IDIuMDY0IDAgMSAxIDIuMDYzIDIuMDY1em0xLjc4MiAxMy4wMTlIMy41NTVWOWgzLjU2NHYxMS40NTJ6TTIyLjIyNSAwSDEuNzcxQy43OTIgMCAwIC43NzQgMCAxLjcyOXYyMC41NDJDMCAyMy4yMjcuNzkyIDI0IDEuNzcxIDI0aDIwLjQ1MUMyMy4yIDI0IDI0IDIzLjIyNyAyNCAyMi4yNzFWMS43MjlDMjQgLjc3NCAyMy4yIDAgMjIuMjIyIDBoLjAwM3oiLz48L3N2Zz4%3D)](https://www.linkedin.com/in/anshuxdev/) [![GitHub](https://img.shields.io/badge/GitHub-161b22?style=flat-square&logo=github&logoColor=a78bfa)](https://github.com/Anshumanpalai) [![LeetCode](https://img.shields.io/badge/LeetCode-161b22?style=flat-square&logo=leetcode&logoColor=60a5fa)](https://leetcode.com/u/anshuxdev/) [![Portfolio](https://img.shields.io/badge/Portfolio-161b22?style=flat-square&logo=vercel&logoColor=a78bfa)](https://portfolio-3s9b.vercel.app/) [![Email](https://img.shields.io/badge/Email-161b22?style=flat-square&logo=gmail&logoColor=60a5fa)](mailto:mrgameryt9050@gmail.com)
 
 ---
 

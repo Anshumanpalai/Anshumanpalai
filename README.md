@@ -1,8 +1,10 @@
 ### Hi, I'm Anshuman Palai 👋
 
-**Java Full Stack Developer | B.Tech CSE '28 | Problem Solver**
+![Location: Chandigarh, India](https://img.shields.io/badge/Location-Chandigarh%2C_India-161b22?style=flat-square&labelColor=0d1117&color=2563eb) ![B.Tech CSE Class of 2028](https://img.shields.io/badge/B.Tech_CSE-Class_of_2028-161b22?style=flat-square&labelColor=0d1117&color=7c3aed) ![Open to Internships & Collabs](https://img.shields.io/badge/Open_to-Internships_%26_Collabs-161b22?style=flat-square&labelColor=0d1117&color=059669)
 
-[![Typing introduction](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=2800&pause=1000&color=A78BFA&vCenter=true&width=460&height=30&lines=Java+Full+Stack+Developer;CSE+%2728+%40+Chandigarh+University;DSA+%26+Problem+Solving+in+Java;Building+Practical+Software)](https://github.com/Anshumanpalai)
+**Java Full Stack Developer · Problem Solver · Chandigarh University**
+
+[![Typing introduction](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&duration=2900&pause=1100&color=A78BFA&vCenter=true&width=520&height=28&lines=Building+full-stack+apps+with+Java+%26+React;Solving+DSA+%26+algorithmic+problems+in+Java;Designing+clean+SQL+%26+RESTful+backend+APIs;B.Tech+CSE+%2728+%40+Chandigarh+University)](https://github.com/Anshumanpalai)
 
 I'm a B.Tech Computer Science and Engineering student at **Chandigarh University**, graduating in **2028**. I'm focused on **Java Full Stack Development**, **Data Structures and Algorithms**, and **SQL**. I enjoy solving problems, learning how systems work, and building practical applications across the frontend and backend. Feel free to [connect](#connect-with-me)!
 
@@ -10,7 +12,7 @@ I'm a B.Tech Computer Science and Engineering student at **Chandigarh University
 
 **Programming Languages**
 
-![Java](https://img.shields.io/badge/Java-161b22?style=flat-square&logo=openjdk&logoColor=F89820) ![JavaScript](https://img.shields.io/badge/JavaScript-161b22?style=flat-square&logo=javascript&logoColor=F7DF1E) ![C](https://img.shields.io/badge/C-161b22?style=flat-square&logo=c&logoColor=A8B9CC) ![C++](https://img.shields.io/badge/C%2B%2B-161b22?style=flat-square&logo=cplusplus&logoColor=00599C) ![Python Basics](https://img.shields.io/badge/Python_Basics-161b22?style=flat-square&logo=python&logoColor=3776AB) ![SQL](https://img.shields.io/badge/SQL-161b22?style=flat-square&logo=postgresql&logoColor=4169E1)
+![Java](https://img.shields.io/badge/Java-161b22?style=flat-square&logo=openjdk&logoColor=F89820) ![JavaScript](https://img.shields.io/badge/JavaScript-161b22?style=flat-square&logo=javascript&logoColor=F7DF1E) ![C](https://img.shields.io/badge/C-161b22?style=flat-square&logo=c&logoColor=A8B9CC) ![C++](https://img.shields.io/badge/C%2B%2B-161b22?style=flat-square&logo=cplusplus&logoColor=00599C) ![Python Basics](https://img.shields.io/badge/Python_Basics-161b22?style=flat-square&logo=python&logoColor=3776AB) ![SQL](https://img.shields.io/badge/SQL-161b22?style=flat-square&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMzhCREY4IiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPGVsbGlwc2UgY3g9IjEyIiBjeT0iNSIgcng9IjkiIHJ5PSIzIi8%2BPHBhdGggZD0iTTMgNXYxNGMwIDEuNjYgNCAzIDkgM3M5LTEuMzQgOS0zVjUiLz48cGF0aCBkPSJNMyAxMmMwIDEuNjYgNCAzIDkgM3M5LTEuMzQgOS0zIi8%2BPC9zdmc%2B)
 
 <img align="right" width="260" alt="Retro pixel-art animation of a developer coding at a neon blue and purple desk setup, drinking steaming chai, with a glowing Code Chai Repeat sign" src="assets/code-chai-repeat.gif" />
 
@@ -34,20 +36,20 @@ I'm a B.Tech Computer Science and Engineering student at **Chandigarh University
 
 ### Currently Learning
 
-- Data Structures and Algorithms using Java
-- Advanced SQL
-- Java Full Stack Development
-- Spring Boot and backend engineering
+- **DSA in Java** — strengthening algorithmic thinking and problem-solving patterns
+- **Advanced SQL** — query optimization, indexing, and relational database design
+- **Java Full Stack Development** — building end-to-end apps with React and Java
+- **Spring Boot & Backend Engineering** — REST APIs, persistence, and clean architecture
 
-### LeetCode Statistics
+### Problem Solving
 
-[![Anshuman's LeetCode statistics](https://leetcard.jacoblin.cool/anshuxdev?theme=dark&font=Fira%20Code&border=0&radius=6)](https://leetcode.com/u/anshuxdev/)
+[![Anshuman's LeetCode statistics and 365-day submission heatmap](https://leetcard.jacoblin.cool/anshuxdev?theme=dark&font=Fira%20Code&border=0&radius=6&ext=heatmap)](https://leetcode.com/u/anshuxdev/)
 
-[View my LeetCode profile](https://leetcode.com/u/anshuxdev/)
+Practice profiles: [LeetCode](https://leetcode.com/u/anshuxdev/) · [CodeChef](https://www.codechef.com/users/anshuxdev) · [GeeksforGeeks](https://www.geeksforgeeks.org/profile/anshuxdev)
 
 ### Connect With Me
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-161b22?style=flat-square&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzBBNjZDMiI%2BPHBhdGggZD0iTTIwLjQ0NyAyMC40NTJoLTMuNTU0di01LjU2OWMwLTEuMzI4LS4wMjctMy4wMzctMS44NTItMy4wMzctMS44NTMgMC0yLjEzNiAxLjQ0NS0yLjEzNiAyLjkzOXY1LjY2N0g5LjM1MVY5aDMuNDE0djEuNTYxaC4wNDZjLjQ3Ny0uOSAxLjYzNy0xLjg1IDMuMzctMS44NSAzLjYwMSAwIDQuMjY3IDIuMzcgNC4yNjcgNS40NTV2Ni4yODZ6TTUuMzM3IDcuNDMzYTIuMDYyIDIuMDYyIDAgMCAxLTIuMDYzLTIuMDY1IDIuMDY0IDIuMDY0IDAgMSAxIDIuMDYzIDIuMDY1em0xLjc4MiAxMy4wMTlIMy41NTVWOWgzLjU2NHYxMS40NTJ6TTIyLjIyNSAwSDEuNzcxQy43OTIgMCAwIC43NzQgMCAxLjcyOXYyMC41NDJDMCAyMy4yMjcuNzkyIDI0IDEuNzcxIDI0aDIwLjQ1MUMyMy4yIDI0IDI0IDIzLjIyNyAyNCAyMi4yNzFWMS43MjlDMjQgLjc3NCAyMy4yIDAgMjIuMjIyIDBoLjAwM3oiLz48L3N2Zz4%3D)](https://www.linkedin.com/in/anshuxdev/) [![GitHub](https://img.shields.io/badge/GitHub-161b22?style=flat-square&logo=github&logoColor=FFFFFF)](https://github.com/Anshumanpalai) [![LeetCode](https://img.shields.io/badge/LeetCode-161b22?style=flat-square&logo=leetcode&logoColor=FFA116)](https://leetcode.com/u/anshuxdev/) [![Portfolio](https://img.shields.io/badge/Portfolio-161b22?style=flat-square&logo=vercel&logoColor=FFFFFF)](https://portfolio-3s9b.vercel.app/) [![Email](https://img.shields.io/badge/Email-161b22?style=flat-square&logo=gmail&logoColor=EA4335)](mailto:mrgameryt9050@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-161b22?style=flat-square&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzBBNjZDMiI%2BPHBhdGggZD0iTTIwLjQ0NyAyMC40NTJoLTMuNTU0di01LjU2OWMwLTEuMzI4LS4wMjctMy4wMzctMS44NTItMy4wMzctMS44NTMgMC0yLjEzNiAxLjQ0NS0yLjEzNiAyLjkzOXY1LjY2N0g5LjM1MVY5aDMuNDE0djEuNTYxaC4wNDZjLjQ3Ny0uOSAxLjYzNy0xLjg1IDMuMzctMS44NSAzLjYwMSAwIDQuMjY3IDIuMzcgNC4yNjcgNS40NTV2Ni4yODZ6TTUuMzM3IDcuNDMzYTIuMDYyIDIuMDYyIDAgMCAxLTIuMDYzLTIuMDY1IDIuMDY0IDIuMDY0IDAgMSAxIDIuMDYzIDIuMDY1em0xLjc4MiAxMy4wMTlIMy41NTVWOWgzLjU2NHYxMS40NTJ6TTIyLjIyNSAwSDEuNzcxQy43OTIgMCAwIC43NzQgMCAxLjcyOXYyMC41NDJDMCAyMy4yMjcuNzkyIDI0IDEuNzcxIDI0aDIwLjQ1MUMyMy4yIDI0IDI0IDIzLjIyNyAyNCAyMi4yNzFWMS43MjlDMjQgLjc3NCAyMy4yIDAgMjIuMjIyIDBoLjAwM3oiLz48L3N2Zz4%3D)](https://www.linkedin.com/in/anshuxdev/) [![GitHub](https://img.shields.io/badge/GitHub-161b22?style=flat-square&logo=github&logoColor=FFFFFF)](https://github.com/Anshumanpalai) [![LeetCode](https://img.shields.io/badge/LeetCode-161b22?style=flat-square&logo=leetcode&logoColor=FFA116)](https://leetcode.com/u/anshuxdev/) [![CodeChef](https://img.shields.io/badge/CodeChef-161b22?style=flat-square&logo=codechef&logoColor=D4A373)](https://www.codechef.com/users/anshuxdev) [![GeeksforGeeks](https://img.shields.io/badge/GeeksforGeeks-161b22?style=flat-square&logo=geeksforgeeks&logoColor=2F8D46)](https://www.geeksforgeeks.org/profile/anshuxdev) [![Portfolio](https://img.shields.io/badge/Portfolio-161b22?style=flat-square&logo=vercel&logoColor=FFFFFF)](https://portfolio-3s9b.vercel.app/) [![Email](https://img.shields.io/badge/Email-161b22?style=flat-square&logo=gmail&logoColor=EA4335)](mailto:mrgameryt9050@gmail.com)
 
 ---
 

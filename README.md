@@ -101,5 +101,3 @@ A minimalist e-commerce storefront project with product browsing, user authentic
 ---
 
 *Building, learning and improving one commit at a time.*
-
-![Profile views](https://komarev.com/ghpvc/?username=Anshumanpalai&style=flat-square&color=7c3aed&label=Profile+Views)
